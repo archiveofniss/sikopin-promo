@@ -526,12 +526,50 @@
   </div>
 </section>
 
+<section class="section" id="riwayat-versi">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:8px;">Riwayat Versi — Bukti Transformasi Digital</h2>
+    <p style="text-align:center; color:var(--muted); max-width:560px; margin:0 auto 36px;">
+      SIKOPIN dikembangkan bertahap: dari <b>Inovasi Digital (v1)</b> yang mendigitalkan pencatatan manual,
+      menjadi <b>Transformasi Digital (v2)</b> dengan hak akses berjenjang, pengingat otomatis, dan perhitungan SHU.
+    </p>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px; max-width:900px; margin:0 auto;">
+
+      <div style="border:1px solid var(--border); border-radius:16px; padding:24px; background:#fafafa;">
+        <span style="display:inline-block; background:#e5e7eb; color:#374151; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; margin-bottom:12px;">VERSI 1 — INOVASI DIGITAL</span>
+        <h3 style="margin:0 0 12px;">SIKOPIN v1</h3>
+        <ul style="color:var(--muted); font-size:14px; line-height:1.8; padding-left:18px; margin:0 0 20px;">
+          <li>Pencatatan Anggota, Simpanan &amp; Pinjaman (dasar)</li>
+          <li>Dashboard &amp; Laporan Keuangan</li>
+          <li>Semua pengguna punya akses yang sama (belum ada peran)</li>
+          <li>Notifikasi jatuh tempo sederhana (bisa hilang kalau terlewat)</li>
+        </ul>
+        <a class="btn btn-ghost" style="border:1px solid var(--border); width:100%; text-align:center; box-sizing:border-box;" href="SIKOPIN_v1.apk" download>⬇ Unduh v1 (Arsip)</a>
+      </div>
+
+      <div style="border:2px solid var(--red); border-radius:16px; padding:24px; background:var(--red-light);">
+        <span style="display:inline-block; background:var(--red); color:#fff; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; margin-bottom:12px;">VERSI 2 — TRANSFORMASI DIGITAL</span>
+        <h3 style="margin:0 0 12px;">SIKOPIN v2 (Terbaru)</h3>
+        <ul style="color:#374151; font-size:14px; line-height:1.8; padding-left:18px; margin:0 0 20px;">
+          <li><b>Hak Akses Multi-Role</b>: Admin / Bendahara / Anggota-Staf</li>
+          <li><b>Notifikasi cerdas</b>: status Terlambat/Hari-ini/Akan-datang + Papan Pengumuman</li>
+          <li><b>Perhitungan SHU</b> otomatis per anggota + ekspor CSV</li>
+          <li><b>Statistik Koperasi</b> real-time di Dashboard</li>
+        </ul>
+        <a class="btn btn-primary" style="width:100%; text-align:center; box-sizing:border-box;" href="SIKOPIN_v2.apk" download>⬇ Unduh v2 (Terbaru)</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <section class="section" id="download">
   <div class="container">
     <div class="cta-final">
       <h2>Siap Digitalkan Koperasi Desa Anda?</h2>
       <p>Unduh SIKOPIN sekarang dan mulai kelola simpanan, pinjaman, serta laporan keuangan koperasi dengan lebih rapi.</p>
-      <button class="btn btn-primary" id="btnDownloadFinal" onclick="openModal()">⬇ Download APK Sekarang</button>
+      <button class="btn btn-primary" id="btnDownloadFinal" onclick="openModal()">⬇ Download APK Sekarang (v2)</button>
     </div>
   </div>
 </section>
@@ -554,11 +592,11 @@
 <div class="modal-overlay" id="downloadModal">
   <div class="modal-box">
     <div class="m-icon">⬇</div>
-    <h3>Unduh SIKOPIN.apk</h3>
-    <p style="margin-bottom:0;">Anda akan mengunduh SIKOPIN.apk. Pastikan mengaktifkan izin "instal dari sumber tidak dikenal" setelah file terunduh.</p>
+    <h3>Unduh SIKOPIN v2.apk</h3>
+    <p style="margin-bottom:0;">Anda akan mengunduh versi terbaru (v2) SIKOPIN.apk. Pastikan mengaktifkan izin "instal dari sumber tidak dikenal" setelah file terunduh. Versi lama (v1) masih tersedia di bagian <a href="#riwayat-versi" onclick="closeModal()">Riwayat Versi</a> untuk keperluan dokumentasi/laporan.</p>
     <div class="modal-actions">
       <button class="btn btn-ghost" style="border:1px solid var(--border);" onclick="closeModal()">Batal</button>
-      <a class="btn btn-primary" href="SIKOPIN.apk" download onclick="closeModal()">Lanjutkan Unduh</a>
+      <a class="btn btn-primary" href="SIKOPIN_v2.apk" download onclick="closeModal()">Lanjutkan Unduh</a>
     </div>
   </div>
 </div>
